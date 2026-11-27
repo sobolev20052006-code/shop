@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Мини-магазин электроники</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h1>Магазин электроники</h1>
+
+    <div class="controls">
+      <input type="text" id="searchInput" placeholder="Поиск по названию..." />
+
+      <button class="filter-btn" data-category="all">Все</button>
+      <button class="filter-btn" data-category="phones">Телефоны</button>
+      <button class="filter-btn" data-category="headphones">Наушники</button>
+      <button class="filter-btn" data-category="laptops">Ноутбуки</button>
+    </div>
+
+    <div class="main-layout">
+      <div id="productsContainer" class="products"></div>
+
+      <div class="cart">
+        <h2>Корзина</h2>
+        <ul id="cartList"></ul>
+
+        <div>
+          <input type="text" id="promoInput" placeholder="Промокод" />
+          <button id="promoBtn">Применить</button>
+        </div>
+
+        <p>
+          <strong>Итого: <span id="totalPrice">0</span> монет</strong>
+        </p>
+
+        <button id="buyBtn">Купить</button>
+        <button id="clearCartBtn">Очистить корзину</button>
+        <p id="cartMessage"></p>
+      </div>
+    </div>
+
+    <div class="game-box">
+      <h2>Бонусная игра</h2>
+      <p>
+        Баланс: <strong><span id="coinsBalance">200</span> монет</strong>
+      </p>
+      <button id="spinBtn">Крутить (10 монет)</button>
+      <p id="gameResult">Нажми, чтобы испытать удачу!</p>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
